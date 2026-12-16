@@ -13,11 +13,6 @@
     "zitatAutor": "Lino Gautschi",
     "naechsteWettkaempfe": [
       {
-        "name": "Interclub Weltmeisterschaft",
-        "ort": "Gqeberha Südafrika",
-        "datum": "2026-12-07"
-      },
-      {
         "name": "French Meeting International",
         "ort": "Paris",
         "datum": "2027-01-29"
@@ -26,6 +21,11 @@
         "name": "SLS Innsbruck",
         "ort": "Innsbruck",
         "datum": "2027-02-06"
+      },
+      {
+        "name": "Lifesavin Summit Dordrecht",
+        "ort": "Dordrecht",
+        "datum": "2027-03-06"
       }
     ]
   },
